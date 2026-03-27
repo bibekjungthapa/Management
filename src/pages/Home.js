@@ -11,7 +11,7 @@ function Home() {
   return (
     <>
     <h1>{name}</h1>
-      <h2>Form Example</h2>
+      <h2>Form</h2>
       <RangePicker />
       <Form
         name="basic"
